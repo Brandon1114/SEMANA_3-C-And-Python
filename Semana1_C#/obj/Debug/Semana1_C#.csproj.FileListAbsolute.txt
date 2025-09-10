@@ -5,3 +5,11 @@ C:\Users\UPN\Desktop\SEM 3\2DO\FA_8454\Semana1_C#\obj\Debug\Semana1_C#.csproj.As
 C:\Users\UPN\Desktop\SEM 3\2DO\FA_8454\Semana1_C#\obj\Debug\Semana1_C#.csproj.CoreCompileInputs.cache
 C:\Users\UPN\Desktop\SEM 3\2DO\FA_8454\Semana1_C#\obj\Debug\Semana1_C#.exe
 C:\Users\UPN\Desktop\SEM 3\2DO\FA_8454\Semana1_C#\obj\Debug\Semana1_C#.pdb
+C:\Users\W11\Desktop\FA\SEMANA_3-C-And-Python\Semana1_C#\bin\Debug\Semana1_C#.exe.config
+C:\Users\W11\Desktop\FA\SEMANA_3-C-And-Python\Semana1_C#\bin\Debug\Semana1_C#.exe
+C:\Users\W11\Desktop\FA\SEMANA_3-C-And-Python\Semana1_C#\bin\Debug\Semana1_C#.pdb
+C:\Users\W11\Desktop\FA\SEMANA_3-C-And-Python\Semana1_C#\obj\Debug\Semana1_C#.csproj.AssemblyReference.cache
+C:\Users\W11\Desktop\FA\SEMANA_3-C-And-Python\Semana1_C#\obj\Debug\Semana1_C#.exe.config
+C:\Users\W11\Desktop\FA\SEMANA_3-C-And-Python\Semana1_C#\obj\Debug\Semana1_C#.csproj.CoreCompileInputs.cache
+C:\Users\W11\Desktop\FA\SEMANA_3-C-And-Python\Semana1_C#\obj\Debug\Semana1_C#.exe
+C:\Users\W11\Desktop\FA\SEMANA_3-C-And-Python\Semana1_C#\obj\Debug\Semana1_C#.pdb
